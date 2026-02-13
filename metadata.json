@@ -1,0 +1,5 @@
+{
+  "name": "LaTeX Formula Extractor",
+  "description": "Upload images of mathematical formulas, including in batches, and convert them into clean LaTeX code. Each result comes with a convenient copy-to-clipboard function.",
+  "requestFramePermissions": []
+}
